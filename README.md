@@ -7,7 +7,7 @@ I'm a data scientist working where public policy, technology, and community meet
 - 👯 I’m looking to collaborate on any projects aimed towards the public good! 
 - 💬 Ask me about Computing, Machine Learning, geopackaging, pipelines, and organizing! 
 - 😄 Pronouns: She / Her / They / Ella
-- 🗣️ Languages: Fluent in English, Spanish native proficiency.
+- 🗣️ Languages: Fluent in English, and Spanish (native).
 - 🏡 Location: San Diego County, CA United States.
 
 
