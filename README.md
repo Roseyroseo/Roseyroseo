@@ -74,6 +74,13 @@ I'm a data scientist working where public policy, technology, and community meet
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI" />
 </p>
 
+**AI & LLMs**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/REST%20APIs-6BA539?style=for-the-badge" alt="REST APIs" />
+</p>
 **Geospatial**
 
 <p align="left">
@@ -84,13 +91,6 @@ I'm a data scientist working where public policy, technology, and community meet
   <img src="https://img.shields.io/badge/GTFS%20transit%20data-555555?style=for-the-badge" alt="GTFS" />
 </p>
 
-**AI & LLMs**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/REST%20APIs-6BA539?style=for-the-badge" alt="REST APIs" />
-</p>
 
 <!--
 **Roseyroseo/Roseyroseo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
